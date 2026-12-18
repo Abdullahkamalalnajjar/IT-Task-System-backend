@@ -1,0 +1,10 @@
+bin/
+obj/
+.idea/
+.vs/
+*.user
+*.suo
+*.db
+App_Data/
+appsettings.Production.json
+.DS_Store
